@@ -32,6 +32,7 @@
   --dim: #8a93a6;
   --blue: #7aa2f7;
   --green: #9ece6a;
+  --amber: #e0af68;
 
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --mono: ui-monospace, "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
@@ -119,14 +120,10 @@ img { max-width: 100%; }
 .badge {
   justify-self: start; display: inline-flex; align-items: center; gap: 10px;
   padding: 8px 12px 8px 10px; border: 1px solid var(--line); border-radius: 3px;
-  background: rgba(158, 206, 106, .05);
+  background: rgba(224, 175, 104, .05);
   font: 12px/1 var(--mono);
 }
-.badge__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); animation: pulse 2.4s ease-out infinite; }
-@keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(158, 206, 106, .55); }
-  80%, 100% { box-shadow: 0 0 0 8px rgba(158, 206, 106, 0); }
-}
+.badge__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); }
 
 .icon { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--dim); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 
@@ -329,7 +326,7 @@ img { max-width: 100%; }
 
     <p class="role" data-es="Técnico informático · Sistemas y redes" data-en="IT technician · Systems &amp; networks">Técnico informático · Sistemas y redes</p>
 
-    <p class="badge"><span class="badge__dot" aria-hidden="true"></span><span data-es="Abierto a propuestas" data-en="Open to offers">Abierto a propuestas</span></p>
+    <p class="badge"><span class="badge__dot" aria-hidden="true"></span><span data-es="Con compromiso actual · solo propuestas serias" data-en="Currently committed · serious offers only">Con compromiso actual · solo propuestas serias</span></p>
 
     <ul class="contact" data-es-aria="Contacto" data-en-aria="Contact" aria-label="Contacto">
       <li><a href="mailto:laboral@pcuevas.eu"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>laboral@pcuevas.eu</a></li>
